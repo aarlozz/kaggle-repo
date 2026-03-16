@@ -4,6 +4,7 @@ on the disaster tweet dataset and save artefacts.
 
 Run:  python train.py
 """
+#this helps to manage the overall code flow
 
 import joblib
 import pandas as pd
